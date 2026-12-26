@@ -16,6 +16,8 @@ I edit videos and make animations with AI. Based in Tashkent, Uzbekistan. Curren
 
 **Use them:** clone this repo and open the folder in Claude Code, or copy a skill folder into `~/.claude/skills/`.
 
-## Skills by others that I recommend
+## Skills by other authors
 
-[GSAP](https://github.com/greensock/gsap-skills) · [Remotion](https://github.com/remotion-dev/skills) · [HyperFrames](https://github.com/heygen-com/hyperframes) · [Claude Animation Skills](https://github.com/artemnovitckii/claude-animation-skills) · [pixelfx](https://github.com/patch-gg/pixelfx) · [Lemo Opuscar](https://github.com/lemomo-ai/lemo-opuscar)
+This repo also bundles video, animation and Blender skills made by other people, each under its own license. See [SKILLS.md](SKILLS.md) for the authors, sources and licenses (in Uzbek).
+
+Also recommended: [Remotion](https://github.com/remotion-dev/skills) · [HyperFrames](https://github.com/heygen-com/hyperframes)

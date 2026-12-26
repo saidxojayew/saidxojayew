@@ -4,3 +4,5 @@ __pycache__/
 node_modules/
 .claude/settings.local.json
 .claude/skills/remotion-*/
+.venv/
+.claude/skills/video-shotcraft/template/public/audio/*.mp3
